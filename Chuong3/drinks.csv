@@ -1,0 +1,11 @@
+country,beer_servings,spirit_servings,wine_servings,total_litres_of_pure_alcohol,continent
+Vietnam,142,2,1,2.0,AS
+China,179,192,8,5.0,AS
+Korea,130,86,9,9.8,AS
+Japan,227,202,16,7.0,AS
+Indonesia,105,1,0,0.1,AS
+Australia,250,72,212,10.4,OC
+Canada,194,122,100,8.2,NA
+Philippines,185,73,1,4.6,AS
+India,203,114,0,2.2,AS
+France,127,151,370,11.8,EU
